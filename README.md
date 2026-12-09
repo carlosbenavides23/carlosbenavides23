@@ -13,6 +13,6 @@
 
 <p align="center">
   <a href="https://youtu.be/kalKy7WYAB4">
-    <b>Praise the code.</b>
+    <b>Praise the code</b>
   </a>
 </p>
